@@ -1,0 +1,143 @@
+.container {
+    display: flex;
+    min-height: 100vh;
+    background: var(--color-background);
+}
+
+.mainContent {
+    flex: 1;
+    margin-left: 260px;
+    display: flex;
+    flex-direction: column;
+}
+
+.content {
+    padding: var(--spacing-lg);
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-xl);
+}
+
+.title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-text-main);
+}
+
+.createButton {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    background: var(--color-primary);
+    color: white;
+    padding: 0.75rem 1.25rem;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-glow);
+    transition: all var(--transition-fast);
+    font-weight: 600;
+}
+
+.createButton:hover {
+    background: hsl(var(--primary-hue), var(--primary-sat), 65%);
+    transform: translateY(-1px);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+.agentCard {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+    transition: all var(--transition-fast);
+    position: relative;
+    overflow: hidden;
+}
+
+.agentCard:hover {
+    border-color: var(--color-border-light);
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.agentHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: var(--spacing-md);
+}
+
+.agentName {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--color-text-main);
+}
+
+.agentModel {
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+    font-family: var(--font-geist-mono);
+    background: rgba(255, 255, 255, 0.05);
+    padding: 2px 6px;
+    border-radius: var(--radius-sm);
+    margin-top: 4px;
+    display: inline-block;
+}
+
+.statusBadge {
+    font-size: 0.75rem;
+    padding: 4px 8px;
+    border-radius: var(--radius-full);
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+.statusActive {
+    background: rgba(var(--color-success), 0.1);
+    color: var(--color-success);
+    border: 1px solid rgba(var(--color-success), 0.2);
+}
+
+.statusIdle {
+    background: rgba(var(--color-text-muted), 0.1);
+    color: var(--color-text-muted);
+    border: 1px solid rgba(var(--color-text-muted), 0.2);
+}
+
+.cardFooter {
+    margin-top: var(--spacing-lg);
+    padding-top: var(--spacing-md);
+    border-top: 1px solid var(--color-border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.lastActive {
+    font-size: 0.8rem;
+    color: var(--color-text-dim);
+}
+
+.actionButton {
+    color: var(--color-text-muted);
+    padding: 4px;
+    border-radius: var(--radius-md);
+    transition: color var(--transition-fast);
+}
+
+.actionButton:hover {
+    background: var(--color-surface-hover);
+    color: var(--color-text-main);
+}
